@@ -1,0 +1,2 @@
+    Checking term_mux v0.1.0 (C:\Programming\RustProjects\term_mux)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.17s
